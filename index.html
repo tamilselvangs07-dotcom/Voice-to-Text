@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Turn your voice into clear, editable text with VoiceText, a simple multilingual speech-to-text workspace."
+    />
+    <meta name="theme-color" content="#f5f7ff" />
+    <title>VoiceText — Speech to Text Converter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="VoiceText home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 3.5a3 3 0 0 0-3 3v5.3a3 3 0 0 0 6 0V6.5a3 3 0 0 0-3-3Z" />
+            <path d="M5.5 10.5v1.3a6.5 6.5 0 0 0 13 0v-1.3M12 18.3v3M8.5 21.3h7" />
+          </svg>
+        </span>
+        <span>voice<span class="brand-accent">text</span></span>
+      </a>
+
+      <button class="menu-toggle icon-button" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#converter">Speech to Text</a>
+        <a href="#history">History</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="theme-toggle icon-button" id="themeToggle" type="button" aria-label="Switch to dark mode">
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="3.5" /><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+        </svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.2 15.1A8.8 8.8 0 0 1 8.9 3.8 8.9 8.9 0 1 0 20.2 15.1Z" />
+        </svg>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero page-width" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR WORDS, IN THE MOMENT</div>
+          <h1>Let your voice<br />do the <span class="gradient-text">writing.</span></h1>
+          <p class="hero-description">
+            Capture your thoughts at the speed you speak. Turn conversations, ideas, and notes into text — simply and naturally.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#converter">
+              Get started <span aria-hidden="true">→</span>
+            </a>
+            <a class="text-link" href="#about">Discover VoiceText <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true"><span>EN</span><span>हि</span><span>த</span></div>
+            <p><strong>7 languages</strong><br />ready when you are</p>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="VoiceText live transcription illustration">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="floating-note note-top"><span class="note-icon">✦</span> Your ideas, captured</div>
+          <div class="voice-card">
+            <div class="voice-card-top"><span class="live-indicator"></span><span>VOICE INPUT</span><span class="voice-card-time">00:18</span></div>
+            <div class="hero-wave" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="voice-card-divider"></div>
+            <p class="transcript-sample">“The best ideas come when you give them room to breathe.”</p>
+            <div class="voice-card-bottom"><span>English (US)</span><span class="sparkle">✧</span><span>VoiceText</span></div>
+          </div>
+          <div class="floating-note note-bottom"><span class="check-icon">✓</span> Ready to edit</div>
+          <div class="art-decoration decoration-one"></div>
+          <div class="art-decoration decoration-two"></div>
+        </div>
+      </section>
+
+      <section class="stats-strip page-width" aria-label="VoiceText features">
+        <div class="stat-item"><span class="stat-icon stat-purple">⌁</span><div><strong>Real-time</strong><span>Words as you speak</span></div></div>
+        <div class="stat-item"><span class="stat-icon stat-blue">◎</span><div><strong>7 languages</strong><span>Find your voice</span></div></div>
+        <div class="stat-item"><span class="stat-icon stat-green">↗</span><div><strong>Made for focus</strong><span>Simple, just like that</span></div></div>
+        <div class="stat-item"><span class="stat-icon stat-orange">⌂</span><div><strong>Saved locally</strong><span>Your history, yours</span></div></div>
+      </section>
+
+      <section class="workspace-section" id="converter">
+        <div class="page-width">
+          <div class="section-heading">
+            <div>
+              <div class="eyebrow"><span class="eyebrow-dot"></span> THE WRITING SPACE</div>
+              <h2>Speak. We’ll <span class="gradient-text">take notes.</span></h2>
+              <p>A little less typing. A little more thinking.</p>
+            </div>
+            <div class="browser-note" id="supportNotice" role="status">
+              <span class="note-shield">◈</span>
+              <span>Speech recognition works best in Chrome or Edge. An internet connection may be required.</span>
+            </div>
+          </div>
+
+          <div class="notice-banner" id="appNotice" role="status" aria-live="polite" hidden></div>
+          <div class="workspace-grid">
+            <section class="transcript-card card" aria-label="Speech to text workspace">
+              <div class="card-header">
+                <div><span class="card-kicker">YOUR TRANSCRIPT</span><h3>A fresh page</h3></div>
+                <label class="language-picker">
+                  <span class="visually-hidden">Recognition language</span>
+                  <select id="languageSelect">
+                    <option value="en-IN">English (India)</option>
+                    <option value="en-US">English (US)</option>
+                    <option value="ta-IN">தமிழ் · Tamil</option>
+                    <option value="hi-IN">हिन्दी · Hindi</option>
+                    <option value="te-IN">తెలుగు · Telugu</option>
+                    <option value="ml-IN">മലയാളം · Malayalam</option>
+                    <option value="kn-IN">ಕನ್ನಡ · Kannada</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="recording-status" id="recordingStatus" aria-live="polite">
+                <span class="status-dot"></span><span id="statusText">Ready when you are</span>
+                <span class="recording-timer" id="recordingTimer">00:00</span>
+              </div>
+              <textarea id="transcript" placeholder="Your words will find their way here… or start typing." aria-label="Editable transcript" spellcheck="true"></textarea>
+              <div class="interim-line" id="interimText" aria-live="polite"></div>
+
+              <div class="transcript-meta">
+                <span><strong id="wordCount">0</strong> words <span class="meta-separator">·</span> <strong id="characterCount">0</strong> characters</span>
+                <span class="autosave-label"><span class="save-check">✓</span> Saved on this device</span>
+              </div>
+
+              <div class="card-divider"></div>
+              <div class="transcript-actions">
+                <div class="action-group">
+                  <button class="button button-record" id="startButton" type="button">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3" /><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3m-3 0h6" /></svg>
+                    Start recording
+                  </button>
+                  <button class="button button-stop" id="stopButton" type="button" disabled>
+                    <span class="stop-square"></span> Stop
+                  </button>
+                  <div class="sound-wave" id="soundWave" aria-hidden="true">
+                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                  </div>
+                </div>
+                <div class="utility-actions">
+                  <button class="utility-button" id="copyButton" type="button" title="Copy transcript" aria-label="Copy transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2" /><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" /></svg><span>Copy</span></button>
+                  <button class="utility-button" id="downloadButton" type="button" title="Download transcript" aria-label="Download transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3" /></svg><span>Download</span></button>
+                  <button class="utility-button utility-clear" id="clearButton" type="button" title="Clear transcript" aria-label="Clear transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3" /></svg><span>Clear</span></button>
+                </div>
+              </div>
+            </section>
+
+            <aside class="side-column">
+              <section class="tip-card card">
+                <div class="tip-icon">✦</div>
+                <span class="card-kicker">A SMALL TIP</span>
+                <h3>Just speak<br />like yourself.</h3>
+                <p>No special commands needed. Take a breath, find a quiet spot, and let your words flow.</p>
+                <div class="tip-decoration" aria-hidden="true">“</div>
+              </section>
+              <section class="privacy-card card">
+                <span class="privacy-icon">◈</span>
+                <div><h3>Your words stay yours.</h3><p>Transcripts are saved in this browser, on this device.</p></div>
+                <span class="privacy-arrow">↗</span>
+              </section>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="history-section page-width" id="history">
+        <div class="history-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> THE THINGS YOU SAID</div>
+            <h2>Your recent <span class="gradient-text">thoughts.</span></h2>
+            <p>Your transcripts are saved here, ready whenever you need them.</p>
+          </div>
+          <button class="button button-quiet" id="clearHistoryButton" type="button" hidden>Clear all history</button>
+        </div>
+        <div class="history-list" id="historyList" aria-live="polite"></div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="page-width about-inner">
+          <div class="about-mark" aria-hidden="true">
+            <span class="about-orbit"></span><span class="about-mic">♫</span><span class="about-spark">✦</span>
+          </div>
+          <div class="about-copy">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> A NOTE FROM US</div>
+            <h2>Made for the<br /><span class="gradient-text">way you think.</span></h2>
+            <p>VoiceText turns the little moments of inspiration into something you can keep. A thought on a walk, a meeting worth remembering, a story you don’t want to lose — just speak, and we’ll help you hold on to it.</p>
+            <a class="text-link" href="#converter">Find your words <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="about-aside"><span>7</span><p>languages.<br />One space for your thoughts.</p><div class="about-language-tags"><span>EN</span><span>हि</span><span>த</span><span>తెలుగు</span></div></div>
+        </div>
+      </section>
+
+      <section class="contact-section page-width" id="contact">
+        <div><div class="eyebrow"><span class="eyebrow-dot"></span> SAY HELLO</div><h2>We’re listening.</h2><p>Have a thought about VoiceText? We’d love to hear it.</p></div>
+        <a class="button button-primary" href="mailto:hello@voicetext.app">Get in touch <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5a3 3 0 0 0-3 3v5.3a3 3 0 0 0 6 0V6.5a3 3 0 0 0-3-3Z" /><path d="M5.5 10.5v1.3a6.5 6.5 0 0 0 13 0v-1.3M12 18.3v3M8.5 21.3h7" /></svg></span><span>voice<span class="brand-accent">text</span></span></a>
+      <p>Made for the words that matter. © <span id="currentYear"></span> VoiceText.</p>
+      <a href="#home">Back to the top ↑</a>
+    </footer>
+  </body>
+</html>
